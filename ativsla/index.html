@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NowPlace</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>📍 NowPlace</h1>
+
+    <input
+        type="text"
+        id="usuario"
+        placeholder="Seu nome"
+    >
+
+    <button onclick="tirarAmbiente()">
+        📷 Criar Now
+    </button>
+
+    <div id="camera">
+        <video id="video" autoplay></video>
+
+        <button onclick="tirarFoto()">
+            Tirar foto
+        </button>
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+    <div id="fotos">
+
+        <div>
+            <h3>Ambiente</h3>
+            <img id="ambiente">
+        </div>
+
+        <div>
+            <h3>Selfie</h3>
+            <img id="selfie">
+        </div>
+
+    </div>
+
+    <p id="local">
+        📍 Localização: aguardando...
+    </p>
+
+    <input
+        type="text"
+        id="legenda"
+        placeholder="O que você está fazendo?"
+    >
+
+    <button
+        id="publicar"
+        onclick="publicar()"
+        disabled
+    >
+        🚀 Publicar Now
+    </button>
+
+    <hr>
+
+    <h2>🌎 Nows próximos</h2>
+
+    <button onclick="buscarNows()">
+        🔄 Buscar Nows
+    </button>
+
+    <p id="mensagem"></p>
+
+    <div id="nows"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
